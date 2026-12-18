@@ -1,0 +1,11 @@
+# Données du cours (ne pas publier)
+*.dcm
+*.csv
+*.npy
+*.zip
+# Poids des modèles (94 Mo chacun, trop lourds pour GitHub)
+*.pt
+# Divers
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
